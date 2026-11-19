@@ -17,7 +17,7 @@ VAR = sys.argv[2] if len(sys.argv) > 2 else "none"
 DIE = float(sys.argv[3]) if len(sys.argv) > 3 else 0.0
 MZ = float(sys.argv[4]) if len(sys.argv) > 4 else 0.3          # max element size along z (mm); mesh study
 RIDGE = sys.argv[5] if len(sys.argv) > 5 else ""                 # "h,hw": outlet splitter ridge (height h, half-width hw at z=0), mm
-TAG = "st2_x%g_%s_d%g" % (XCOL, VAR.replace(",", "-").replace("+", "_"), DIE) + ("" if MZ == 0.3 else "_mz%g" % MZ)       + ("" if not RIDGE else "_rg" + RIDGE.replace(",", "-"))
+TAG = ("vroof_" if os.environ.get("VROOF") == "1" else "") + "st2_x%g_%s_d%g" % (XCOL, VAR.replace(",", "-").replace("+", "_"), DIE) + ("" if MZ == 0.3 else "_mz%g" % MZ)       + ("" if not RIDGE else "_rg" + RIDGE.replace(",", "-"))
 HERE = r"D:\Cold Plate Competition\icepak"
 T_IN = 45.0
 Q_SLICE = 0.347 * 0.05e-3 * 2e-3
@@ -78,6 +78,8 @@ try:
             while z_ + 1e-9 < zend:
                 L_ = min(w_, zend - z_)
                 roof_objs.append(ipk.modeler.create_box([0, 9.4, z_], [0.05, 0.1, L_], name="roof%d" % k_, material="copper"))
+                if os.environ.get("VROOF") == "1":     # conservative bound on the 45-deg V underside: extra 0.05 mm over the outer half-gap
+                    roof_objs.append(ipk.modeler.create_box([0.025, 9.35, z_], [0.025, 0.05, L_], name="roofv%d" % k_, material="copper"))
                 z_ += w_ + s_; k_ += 1
         res["roof_strips"] = k_
     if RIDGE:                     # copper splitter ridge filling the gap at the outlet stagnation line (symmetry plane z=0)

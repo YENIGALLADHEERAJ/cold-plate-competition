@@ -66,8 +66,9 @@ def content(r, tbl, fom_def):
         ("BodyText", "**Assumptions.** Water properties at 50 °C; copper k = 400 W/m·K (Icepak library; using the 380 W/m·K quoted for printed copper "
          "raises the GPU peak by about 0.5 K and does not change the FoM). Laminar flow (Re ≤ 150 in the fins). The 1.5 µm roughness is under "
          "1% of the channel hydraulic diameter, so we neglected it. Each column slice treats its power column as repeating across x, which removes "
-         "lateral spreading to cooler neighbours and is therefore slightly conservative. Uniform flow across the 54 mm fin array: the plenum dynamic head (about "
-         "0.1 kPa) is under 3% of the fin pressure drop. The sensor temperature is the mean chip-face temperature over each 2 × 2 mm RTD cell, and "
+         "lateral spreading to cooler neighbours and is therefore slightly conservative. Uniform flow across the 54 mm fin array: a 1-D dividing-manifold "
+         "model of the real inlet plenum (3 mm × 52 mm, extracted from the assembly CAD) gives a column-to-column flow spread below 1%, worth about 0.1 K. "
+         "Modelling the canopy's 45° V underside as extra blockage changes T_{HBM} by 0.01 K, so the flat-roof canopy model is adequate. The sensor temperature is the mean chip-face temperature over each 2 × 2 mm RTD cell, and "
          "T_{GPU} and T_{HBM} are the maxima over all cells, as in the guidance [1]." + mesh),
         ("BodyText", "**Pressure drop.** The slice models give the pressure drop from the plenum to the outlet slot (fins, canopy and slot). We added the "
          "manifold and fittings from loss coefficients [6]. The two 90° barbed fittings (5.59 mm bore, 1.53 m/s) have K ≈ 2.9 each, and the ports and "

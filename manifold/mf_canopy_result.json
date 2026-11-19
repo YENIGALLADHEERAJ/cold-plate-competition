@@ -1,0 +1,23 @@
+{
+ "tag": "mf_canopy",
+ "ky": 11000.0,
+ "regime": "turb",
+ "imported": [
+  "Region",
+  "OpenCASCADESTEPtranslator7",
+  "OpenCASCADESTEPtranslator7_1",
+  "OpenCASCADESTEPtranslator7_2",
+  "OpenCASCADESTEPtranslator7_3",
+  "OpenCASCADESTEPtranslator7_4",
+  "OpenCASCADESTEPtranslator7_5"
+ ],
+ "region_bbox": [
+  -46.0,
+  7.5,
+  -30.0,
+  29.0,
+  29.5000513397155,
+  30.0000000000005
+ ],
+ "error": "e, args)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\dheer\\AppData\\Roaming\\Python\\Python311\\site-packages\\ansys\\aedt\\core\\internal\\grpc_plugin_dll_class.py\", line 140, in __Invoke__\n    raise GrpcApiError(f\"Failed to execute gRPC AEDT command: {funcName}\")\nansys.aedt.core.internal.errors.GrpcApiError: Failed to execute gRPC AEDT command: AssignResistanceBoundary\n\nThe above exception was the direct cause of the following exception:\n\nTraceback (most recent call last):\n  File \"D:\\Cold Plate Competition\\manifold\\manifold_cfd.py\", line 38, in <module>\n    ipk.assign_resistance(n, boundary_name=\"res_\" + n, fluid=\"water50c\", laminar=True, loss_type=\"Loss Curve\",\n  File \"C:\\Users\\dheer\\AppData\\Roaming\\Python\\Python311\\site-packages\\ansys\\aedt\\core\\generic\\general_methods.py\", line 281, in wrapper\n    return raise_exception_or_return_false(e)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\dheer\\AppData\\Roaming\\Python\\Python311\\site-packages\\ansys\\aedt\\core\\generic\\general_methods.py\", line 240, in raise_exception_or_return_false\n    raise e\n  File \"C:\\Users\\dheer\\AppData\\Roaming\\Python\\Python311\\site-packages\\ansys\\aedt\\core\\generic\\general_methods.py\", line 256, in wrapper\n    out = user_function(*args, **kwargs)\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\dheer\\AppData\\Roaming\\Python\\Python311\\site-packages\\ansys\\aedt\\core\\icepak.py\", line 4686, in assign_resistance\n    bound = self._create_boundary(boundary_name, props, \"Resistance\")\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\dheer\\AppData\\Roaming\\Python\\Python311\\site-packages\\ansys\\aedt\\core\\generic\\general_methods.py\", line 281, in wrapper\n    return raise_exception_or_return_false(e)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\dheer\\AppData\\Roaming\\Python\\Python311\\site-packages\\ansys\\aedt\\core\\generic\\general_methods.py\", line 240, in raise_exception_or_return_false\n    raise e\n  File \"C:\\Users\\dheer\\AppData\\Roaming\\Python\\Python311\\site-packages\\ansys\\aedt\\core\\generic\\general_methods.py\", line 256, in wrapper\n    out = user_function(*args, **kwargs)\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\dheer\\AppData\\Roaming\\Python\\Python311\\site-packages\\ansys\\aedt\\core\\mixins.py\", line 86, in _create_boundary\n    raise AEDTRuntimeError(f\"Failed to create boundary {boundary_type} {name}\") from e\nansys.aedt.core.internal.errors.AEDTRuntimeError: Failed to create boundary Resistance res_hbm_p\n"
+}

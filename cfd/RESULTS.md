@@ -201,3 +201,9 @@ Prior K-16 competition (2025-26) used split flow entering at the top centre and 
 - CAD drop-in: provided Baseline_Fin_Plate.stp and cad/baseline_regen.step differ by 0.0000 mm3 (boolean, both ways); canopy_A = baseline + 55.4 mm3, same frame.
 - Bug fixed: slice_stack2.py closed projects without saving after solve, so solved fields were discarded (only exported .fld/json kept). Now saves after solve. The 4 submission projects were re-solved and archived with results (32-37 MB .aedtz each).
 - submission/: CAD/canopy_A_step.zip, CAD/Assembly_provided.stp, simulation/ (4 solved .aedtz, scripts, results.json, column CSV, figures), simulation_files.zip (100 MB), README.md. Paper not built (waiting for the team's go-ahead).
+
+## 2026-11-19 verification of remaining assumptions
+- Manifold geometry extracted from Assembly.stp (manifold/extract.py, fluid_info.py): inlet bore 5.588 mm at x=-34.575 -> 8.44 mm square chimney -> plenum y 17.5-20.5 (3 mm) over the whole plate (x -40.1..27.1, z +/-26.1) -> 11 mm wide HBM openings (z 15.07-26.07) down to the fins; outlet: slot |z|<1.5 widening to +/-4.22 -> 8.44 mm chimney -> 5.588 mm bore at x=0.
+- 3-D Icepak manifold CFD with porous fin blocks: abandoned. Loss-curve resistance fails to create; device-resistance test ducts crash the student solver ("Engine terminated unexpectedly", "Failed to obtain mesh size for ... Student mesh limit check").
+- 1-D dividing-manifold model (manifold/plenum_1d.py; plenum 3 x 52.15 mm, inlet Re ~2460, fins 5.17 kPa linear): column flow spread 0.99% (full momentum recovery), 0.46% (half), 0.07% (friction only); x=+/-8: within 0.2%. Uniform-flow column assumption confirmed (~0.1 K effect).
+- Canopy V underside bound (extra 0.05 mm blockage over the outer half-gap, x=7.07): HBM 62.44 vs 62.45, GPU 97.77 vs 97.76, dP 5.14 vs 5.17 kPa. Flat-roof model adequate.

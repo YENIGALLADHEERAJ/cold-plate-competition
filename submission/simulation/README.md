@@ -1,7 +1,7 @@
 # Submission package: slotted-canopy fin plate (canopy_A)
 
 2026-2027 ASME K-16 / IEEE ITherm Cold Plate Student Design Competition.
-White paper: not included yet (added at the end).
+White paper: `white_paper.pdf` (draft; team names, affiliations, mentor and the AI-use statement still to be filled in `white_paper.docx`).
 
 ## CAD
 | File | What it is |
@@ -32,6 +32,8 @@ Laminar, steady, conjugate Icepak models of a column slice: half a fin pitch wid
 
 ΔP = Icepak slice (plenum to outlet slot) + manifold and two barbed fittings from loss coefficients (6.87 kPa).
 Mesh study (axial cell 0.3 → 0.15 mm): the HBM gain changes by 0.09 K.
+Flow uniformity: a 1-D dividing-manifold model of the real plenum (geometry extracted from the assembly) gives < 1% column-to-column flow spread (manifold/plenum_1d.py).
+Canopy V underside: modelled as extra blockage, T_HBM changes by 0.01 K (flat-roof model adequate).
 Print tolerance (slot width ±1 pixel = ±33 µm at the limiting column): T_HBM 62.07 °C (0.067 mm slots) / 62.72 °C (0.133 mm slots) vs 62.45 °C nominal, so FoM stays within about 0.095-0.12.
 Sensitivity, 0.7 mm Si die from the CAD with heat at the active face: baseline 106.6 / 69.0 °C, design 106.5 / 65.4 °C. Both exceed the GPU limit in that chip model; the design never raises T_GPU.
 
