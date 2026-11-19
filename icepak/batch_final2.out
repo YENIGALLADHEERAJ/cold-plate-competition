@@ -1,0 +1,62 @@
+skip st2_x-3.75_none_d0_mz0.15
+skip st2_x-3.75_0.46667-0.1-15.1-25.0_d0_mz0.15
+skip st2_x-3.08_none_d0.7
+skip st2_x-3.08_0.46667-0.1-15.1-25.0_d0.7
+skip st2_x-1.08_none_d0.7
+skip st2_x-1.08_0.46667-0.1-15.1-25.0_d0.7
+skip st2_x1.07_none_d0.7
+skip st2_x1.07_0.46667-0.1-15.1-25.0_d0.7
+skip st2_x3.07_none_d0.7
+FAIL st2_x3.07_0.46667-0.1-15.1-25.0_d0.7 15s
+skip st2_x-25.08_none_d0
+skip st2_x-25.08_0.46667-0.1-15.1-25.0_d0
+skip st2_x-23.08_none_d0
+skip st2_x-23.08_0.46667-0.1-15.1-25.0_d0
+skip st2_x-21.08_none_d0
+skip st2_x-21.08_0.46667-0.1-15.1-25.0_d0
+skip st2_x-19.08_none_d0
+skip st2_x-19.08_0.46667-0.1-15.1-25.0_d0
+skip st2_x-17.08_none_d0
+skip st2_x-17.08_0.46667-0.1-15.1-25.0_d0
+skip st2_x-15.08_none_d0
+skip st2_x-15.08_0.46667-0.1-15.1-25.0_d0
+done st2_x-13.08_none_d0 106s
+done st2_x-13.08_0.46667-0.1-15.1-25.0_d0 132s
+done st2_x-11.08_none_d0 120s
+done st2_x-11.08_0.46667-0.1-15.1-25.0_d0 137s
+done st2_x-9.08_none_d0 118s
+done st2_x-9.08_0.46667-0.1-15.1-25.0_d0 135s
+done st2_x-7.08_none_d0 116s
+done st2_x-7.08_0.46667-0.1-15.1-25.0_d0 137s
+done st2_x-5.08_none_d0 122s
+done st2_x-5.08_0.46667-0.1-15.1-25.0_d0 141s
+done st2_x-3.08_none_d0 114s
+done st2_x-3.08_0.46667-0.1-15.1-25.0_d0 135s
+done st2_x-1.08_none_d0 114s
+done st2_x-1.08_0.46667-0.1-15.1-25.0_d0 137s
+done st2_x1.07_none_d0 119s
+done st2_x1.07_0.46667-0.1-15.1-25.0_d0 140s
+done st2_x3.07_none_d0 117s
+done st2_x3.07_0.46667-0.1-15.1-25.0_d0 135s
+done st2_x5.07_none_d0 116s
+done st2_x5.07_0.46667-0.1-15.1-25.0_d0 134s
+done st2_x7.07_none_d0 116s
+done st2_x7.07_0.46667-0.1-15.1-25.0_d0 142s
+done st2_x9.07_none_d0 125s
+done st2_x9.07_0.46667-0.1-15.1-25.0_d0 138s
+done st2_x11.07_none_d0 121s
+done st2_x11.07_0.46667-0.1-15.1-25.0_d0 130s
+done st2_x13.07_none_d0 114s
+done st2_x13.07_0.46667-0.1-15.1-25.0_d0 132s
+done st2_x15.07_none_d0 131s
+done st2_x15.07_0.46667-0.1-15.1-25.0_d0 138s
+done st2_x17.07_none_d0 128s
+done st2_x17.07_0.46667-0.1-15.1-25.0_d0 134s
+done st2_x19.07_none_d0 120s
+done st2_x19.07_0.46667-0.1-15.1-25.0_d0 134s
+done st2_x21.07_none_d0 118s
+done st2_x21.07_0.46667-0.1-15.1-25.0_d0 134s
+done st2_x23.07_none_d0 116s
+done st2_x23.07_0.46667-0.1-15.1-25.0_d0 134s
+done st2_x25.07_none_d0 119s
+done st2_x25.07_0.46667-0.1-15.1-25.0_d0 137s

@@ -1,0 +1,8 @@
+{
+  "name": "canopy_A",
+  "note": "Lead concept: baseline straight fins (0.1/0.1) + slotted inflow canopy over the open HBM zones (|y| 15.1-25.0 mm, open beyond). Strips 14 px (0.4667 mm), slots 3 px (0.1 mm), roof 0.1 mm + 45 deg V underside.",
+  "zones": [
+    {"type": "straight", "t": 0.1, "g": 0.1, "y_lo": 0.0, "y_hi": 26.075}
+  ],
+  "canopy": {"y_lo": 15.1, "y_hi": 25.0, "w": 0.46667, "s": 0.1, "thick": 0.1, "chamfer": 0.05}
+}

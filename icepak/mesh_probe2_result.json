@@ -1,0 +1,20 @@
+{
+ "variants": [
+  {
+   "name": "x6.25um_y80um_z300um",
+   "edit": "ok",
+   "generate": true,
+   "mesh_s": 4,
+   "cells_reported_if_over_limit": "no new over-limit message",
+   "stats": "GrpcApiError('Failed to retrieve attribute ExportMeshStats from gRPC API')"
+  },
+  {
+   "name": "x12.5um_y100um_z500um",
+   "edit": "GrpcApiError('Failed to execute gRPC AEDT command: EditGlobalMeshRegion')",
+   "generate": "GrpcApiError('Failed to execute gRPC AEDT command: GenerateMesh')",
+   "mesh_s": 0,
+   "cells_reported_if_over_limit": "no new over-limit message",
+   "stats": "GrpcApiError('Failed to retrieve attribute ExportMeshStats from gRPC API')"
+  }
+ ]
+}

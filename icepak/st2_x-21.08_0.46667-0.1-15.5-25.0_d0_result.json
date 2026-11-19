@@ -1,0 +1,152 @@
+{
+ "xcol": -21.08,
+ "variant": "0.46667,0.1,15.5,25.0",
+ "die_mm": 0.0,
+ "rows": {
+  "gpu": [
+   [
+    15.0,
+    13.0,
+    8.0
+   ],
+   [
+    13.0,
+    11.0,
+    2.4
+   ],
+   [
+    11.0,
+    9.0,
+    0.0
+   ],
+   [
+    9.0,
+    7.0,
+    0.0
+   ],
+   [
+    7.0,
+    5.0,
+    0.0
+   ],
+   [
+    5.0,
+    3.0,
+    0.0
+   ],
+   [
+    3.0,
+    1.0,
+    0.0
+   ],
+   [
+    1.0,
+    -1.0,
+    0.0
+   ],
+   [
+    -1.0,
+    -3.0,
+    0.0
+   ],
+   [
+    -3.0,
+    -5.0,
+    0.0
+   ],
+   [
+    -5.0,
+    -7.0,
+    0.0
+   ],
+   [
+    -7.0,
+    -9.0,
+    0.0
+   ],
+   [
+    -9.0,
+    -11.0,
+    0.0
+   ],
+   [
+    -11.0,
+    -13.0,
+    2.4
+   ],
+   [
+    -13.0,
+    -15.0,
+    8.0
+   ]
+  ],
+  "hbm_top": [
+   [
+    25.08,
+    23.08,
+    1.2
+   ],
+   [
+    23.08,
+    21.08,
+    1.2
+   ],
+   [
+    21.08,
+    19.08,
+    1.6
+   ],
+   [
+    19.08,
+    17.08,
+    2.0
+   ],
+   [
+    17.08,
+    15.079999999999998,
+    2.0
+   ]
+  ],
+  "hbm_bot": [
+   [
+    -15.07,
+    -17.07,
+    2.0
+   ],
+   [
+    -17.07,
+    -19.07,
+    2.0
+   ],
+   [
+    -19.07,
+    -21.07,
+    1.6
+   ],
+   [
+    -21.07,
+    -23.07,
+    1.2
+   ],
+   [
+    -23.07,
+    -25.07,
+    1.2
+   ]
+  ]
+ },
+ "materials": {
+  "plastic": "Teflon (tm)",
+  "silicon_src": "silicon"
+ },
+ "roof_strips": 17,
+ "region_bbox": [
+  0.0,
+  5.3,
+  0.0,
+  0.100000000000002,
+  20.5,
+  27.60016
+ ],
+ "error": " DynamicFunc\n    return self.__Invoke__(method_name, args)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\dheer\\AppData\\Roaming\\Python\\Python311\\site-packages\\ansys\\aedt\\core\\internal\\grpc_plugin_dll_class.py\", line 140, in __Invoke__\n    raise GrpcApiError(f\"Failed to execute gRPC AEDT command: {funcName}\")\nansys.aedt.core.internal.errors.GrpcApiError: Failed to execute gRPC AEDT command: AssignSymmetryWallBoundary\n\nThe above exception was the direct cause of the following exception:\n\nTraceback (most recent call last):\n  File \"D:\\Cold Plate Competition\\icepak\\slice_stack2.py\", line 93, in <module>\n    ipk.assign_symmetry_wall(sym, boundary_name=\"sym\")\n  File \"C:\\Users\\dheer\\AppData\\Roaming\\Python\\Python311\\site-packages\\ansys\\aedt\\core\\generic\\general_methods.py\", line 281, in wrapper\n    return raise_exception_or_return_false(e)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\dheer\\AppData\\Roaming\\Python\\Python311\\site-packages\\ansys\\aedt\\core\\generic\\general_methods.py\", line 240, in raise_exception_or_return_false\n    raise e\n  File \"C:\\Users\\dheer\\AppData\\Roaming\\Python\\Python311\\site-packages\\ansys\\aedt\\core\\generic\\general_methods.py\", line 256, in wrapper\n    out = user_function(*args, **kwargs)\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\dheer\\AppData\\Roaming\\Python\\Python311\\site-packages\\ansys\\aedt\\core\\icepak.py\", line 4440, in assign_symmetry_wall\n    bound = self._create_boundary(boundary_name, props, \"Symmetry Wall\")\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\dheer\\AppData\\Roaming\\Python\\Python311\\site-packages\\ansys\\aedt\\core\\generic\\general_methods.py\", line 281, in wrapper\n    return raise_exception_or_return_false(e)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\dheer\\AppData\\Roaming\\Python\\Python311\\site-packages\\ansys\\aedt\\core\\generic\\general_methods.py\", line 240, in raise_exception_or_return_false\n    raise e\n  File \"C:\\Users\\dheer\\AppData\\Roaming\\Python\\Python311\\site-packages\\ansys\\aedt\\core\\generic\\general_methods.py\", line 256, in wrapper\n    out = user_function(*args, **kwargs)\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\dheer\\AppData\\Roaming\\Python\\Python311\\site-packages\\ansys\\aedt\\core\\mixins.py\", line 86, in _create_boundary\n    raise AEDTRuntimeError(f\"Failed to create boundary {boundary_type} {name}\") from e\nansys.aedt.core.internal.errors.AEDTRuntimeError: Failed to create boundary Symmetry Wall sym\n"
+}

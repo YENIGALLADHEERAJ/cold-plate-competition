@@ -1,0 +1,29 @@
+done st2_x-3.75_none_d0_mz0.15 200s
+done st2_x-3.75_0.46667-0.1-15.1-25.0_d0_mz0.15 197s
+done st2_x-3.08_none_d0.7 127s
+done st2_x-3.08_0.46667-0.1-15.1-25.0_d0.7 150s
+done st2_x-1.08_none_d0.7 122s
+done st2_x-1.08_0.46667-0.1-15.1-25.0_d0.7 149s
+done st2_x1.07_none_d0.7 123s
+done st2_x1.07_0.46667-0.1-15.1-25.0_d0.7 137s
+skip st2_x-3.75_none_d0_mz0.15
+skip st2_x-3.75_0.46667-0.1-15.1-25.0_d0_mz0.15
+skip st2_x-3.08_none_d0.7
+skip st2_x-3.08_0.46667-0.1-15.1-25.0_d0.7
+skip st2_x-1.08_none_d0.7
+skip st2_x-1.08_0.46667-0.1-15.1-25.0_d0.7
+skip st2_x1.07_none_d0.7
+skip st2_x1.07_0.46667-0.1-15.1-25.0_d0.7
+skip st2_x3.07_none_d0.7
+busy (another batch) st2_x3.07_0.46667-0.1-15.1-25.0_d0.7
+done st2_x-25.08_none_d0 123s
+done st2_x-25.08_0.46667-0.1-15.1-25.0_d0 137s
+done st2_x-23.08_none_d0 126s
+done st2_x-23.08_0.46667-0.1-15.1-25.0_d0 146s
+done st2_x-21.08_none_d0 129s
+done st2_x-21.08_0.46667-0.1-15.1-25.0_d0 145s
+done st2_x-19.08_none_d0 124s
+done st2_x-19.08_0.46667-0.1-15.1-25.0_d0 139s
+done st2_x-17.08_none_d0 118s
+done st2_x-17.08_0.46667-0.1-15.1-25.0_d0 145s
+done st2_x-15.08_none_d0 116s

@@ -1,0 +1,75 @@
+{
+ "water_materials": [
+  "Water vapor, gas",
+  "Water, distilled",
+  "Water, fresh",
+  "Water, salt",
+  "water_distilled",
+  "water_fresh",
+  "water_sea",
+  "Water 0.2-35C 0.1-400GHz",
+  "Water(@360K)",
+  "Water(@320K)",
+  "Water Vapor",
+  "Water",
+  "Water Vapor(@373K)",
+  "Water(@280K)"
+ ],
+ "mat_type": "Fluid",
+ "region_props": {
+  "solve_inside": true,
+  "model": "?",
+  "material": "water50c",
+  "bbox": [
+   0.0,
+   0.0,
+   -0.999990000000001,
+   0.1,
+   4.0,
+   25.59999
+  ]
+ },
+ "fluid_material": "water50c (rho 988, cp 4181, k 0.64, mu 5.47e-4)",
+ "region_bbox": [
+  0.0,
+  0.0,
+  -0.999990000000001,
+  0.1,
+  4.0,
+  25.59999
+ ],
+ "region_faces": {
+  "(0, 0.0)": 10,
+  "(0, 0.1)": 12,
+  "(1, 0.0)": 9,
+  "(1, 4.0)": 11,
+  "(2, 0.0)": 8,
+  "(2, 24.6)": 7
+ },
+ "inlet_face_velocity": 0.08675,
+ "mesh_note": "requested ~16 x 48 x 82 cells",
+ "solved": true,
+ "p_inlet": {
+  "Min": "5883.13",
+  "Max": "5926.3",
+  "Mean": "5901.51",
+  "Stdev": "15.7125",
+  "Unit": "N/m^2"
+ },
+ "p_outlet": {
+  "Min": "-6.22761",
+  "Max": "0",
+  "Mean": "-0.172282",
+  "Stdev": "0.70398",
+  "Unit": "N/m^2"
+ },
+ "T_heater": {
+  "Min": "49.6729",
+  "Max": "55.3596",
+  "Mean": "52.6976",
+  "Stdev": "1.83447",
+  "Unit": "C"
+ },
+ "T_bottom_field": 51.70050370774762,
+ "elapsed_s": 58
+}

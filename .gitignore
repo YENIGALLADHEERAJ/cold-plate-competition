@@ -1,0 +1,18 @@
+# Ansys Icepak / AEDT projects and solver output (large, regenerable from icepak/*.py)
+*.aedt
+*.aedtresults/
+*.pyaedt/
+*.auto
+*.lock
+# logs
+*.log
+# OpenFOAM case directories (regenerate with cfd/make_unitcell.py)
+cfd/*/
+# very large CAD (regenerate with cad/finplate_gen.py; zipped copy is tracked)
+cad/canopy_A.step
+cad/offset_demo.step
+# 100 MB+ upload bundle (rebuild from submission/simulation; GitHub limit is 100 MB)
+submission/simulation_files.zip
+# python
+__pycache__/
+*.pyc

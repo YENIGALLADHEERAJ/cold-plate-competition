@@ -1,0 +1,9 @@
+{
+  "name": "offset_demo",
+  "note": "Example only: offset strips under the gasket (GPU) zone, straight fins under the slot and the open HBM zone.",
+  "zones": [
+    {"type": "straight", "t": 0.1, "g": 0.1, "y_lo": 0.0,  "y_hi": 1.5},
+    {"type": "offset",   "t": 0.1, "g": 0.1, "Ls": 1.0, "ry": 0.1, "y_lo": 1.6, "y_hi": 15.1},
+    {"type": "straight", "t": 0.1, "g": 0.1, "y_lo": 15.2, "y_hi": 26.075}
+  ]
+}

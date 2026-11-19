@@ -1,0 +1,144 @@
+FutureWarning: As part of our ongoing efforts to align with the Python Scientific Community's best practices, we are moving towards adopting SPEC 0000 (https://scientific-python.org/specs/spec-0000/). To ensure compatibility and take full advantage of the latest features and improvements, we strongly recommend updating the Python version being used.
+PyAEDT INFO: Parsing D:\Cold Plate Competition\icepak\st2_x7.07_none_d0.aedt.
+PyAEDT INFO: Python version 3.11.1 (tags/v3.11.1:a7a450f, Dec  6 2022, 19:58:39) [MSC v.1934 64 bit (AMD64)].
+PyAEDT INFO: PyAEDT version 1.10.0.
+PyAEDT INFO: Initializing new Desktop session.
+PyAEDT INFO: AEDT version 2025.2SV Student.
+PyAEDT INFO: File D:\Cold Plate Competition\icepak\st2_x7.07_none_d0.aedt correctly loaded. Elapsed time: 0m 0sec
+PyAEDT INFO: New AEDT session is starting on gRPC port 62615.
+PyAEDT INFO: Starting new AEDT gRPC session on port 62615.
+PyAEDT INFO: Launching AEDT server with gRPC transport mode: TransportMode.WNUA
+PyAEDT INFO: Electronics Desktop started on gRPC port 62615 after 10.2 seconds.
+PyAEDT INFO: AEDT installation Path D:\Ansys ICEPAK\ANSYS Inc\ANSYS Student\v252\AnsysEM
+PyAEDT INFO: 2025.2SV Student version started with process ID 32132.
+PyAEDT INFO: Non-graphical mode detected. Disabling Desktop logs.
+PyAEDT INFO: Project st2_x7.07_none_d0 has been opened.
+PyAEDT INFO: Active Design set to stack
+PyAEDT INFO: AEDT objects correctly read
+PyAEDT ERROR: **************************************************************
+PyAEDT ERROR:   File "D:\Cold Plate Competition\icepak\export_archives.py", line 12, in <module>
+PyAEDT ERROR:     print(tag, "archive ->", ipk.archive_project(dest, include_results=True), flush=True)
+PyAEDT ERROR: Design.archive_project() got an unexpected keyword argument 'include_results' on archive_project
+PyAEDT ERROR: Method arguments: 
+PyAEDT ERROR:     project_path = D:\Cold Plate Competition\submission\simulation\st2_x7.07_none_d0.aedtz 
+PyAEDT ERROR:     include_results = True 
+PyAEDT ERROR: **************************************************************
+PyAEDT INFO: Desktop has been released.
+st2_x7.07_none_d0 FAILED TypeError("Design.archive_project() got an unexpected keyword argument 'include_results'")
+PyAEDT INFO: Parsing D:\Cold Plate Competition\icepak\st2_x7.07_0.46667-0.1-15.1-25.0_d0.aedt.
+PyAEDT INFO: Python version 3.11.1 (tags/v3.11.1:a7a450f, Dec  6 2022, 19:58:39) [MSC v.1934 64 bit (AMD64)].
+PyAEDT INFO: PyAEDT version 1.10.0.
+PyAEDT INFO: Initializing new Desktop session.
+PyAEDT INFO: AEDT version 2025.2SV Student.
+PyAEDT INFO: File D:\Cold Plate Competition\icepak\st2_x7.07_0.46667-0.1-15.1-25.0_d0.aedt correctly loaded. Elapsed time: 0m 0sec
+PyAEDT INFO: New AEDT session is starting on gRPC port 62628.
+PyAEDT INFO: Starting new AEDT gRPC session on port 62628.
+PyAEDT INFO: Launching AEDT server with gRPC transport mode: TransportMode.WNUA
+PyAEDT INFO: Electronics Desktop started on gRPC port 62628 after 9.9 seconds.
+PyAEDT INFO: AEDT installation Path D:\Ansys ICEPAK\ANSYS Inc\ANSYS Student\v252\AnsysEM
+PyAEDT INFO: 2025.2SV Student version started with process ID 25752.
+PyAEDT INFO: Non-graphical mode detected. Disabling Desktop logs.
+PyAEDT INFO: Project st2_x7.07_0.46667-0.1-15.1-25.0_d0 has been opened.
+PyAEDT ERROR: **************************************************************
+PyAEDT ERROR:   File "D:\Cold Plate Competition\icepak\export_archives.py", line 10, in <module>
+PyAEDT ERROR:     ipk = Icepak(project=os.path.join(HERE, tag + ".aedt"), design="stack", version="2025.2", student_version=True, non_graphical=True, new_desktop=True)
+PyAEDT ERROR:   File "C:\Users\dheer\AppData\Roaming\Python\Python311\site-packages\ansys\aedt\core\icepak.py", line 189, in __init__
+PyAEDT ERROR:     FieldAnalysisIcepak.__init__(
+PyAEDT ERROR:   File "C:\Users\dheer\AppData\Roaming\Python\Python311\site-packages\ansys\aedt\core\application\analysis_icepak.py", line 116, in __init__
+PyAEDT ERROR:     FieldAnalysis3D.__init__(
+PyAEDT ERROR:   File "C:\Users\dheer\AppData\Roaming\Python\Python311\site-packages\ansys\aedt\core\application\analysis_3d.py", line 138, in __init__
+PyAEDT ERROR:     Analysis.__init__(
+PyAEDT ERROR:   File "C:\Users\dheer\AppData\Roaming\Python\Python311\site-packages\ansys\aedt\core\application\analysis.py", line 157, in __init__
+PyAEDT ERROR:     Design.__init__(
+PyAEDT ERROR:   File "C:\Users\dheer\AppData\Roaming\Python\Python311\site-packages\ansys\aedt\core\application\design.py", line 271, in __init__
+PyAEDT ERROR:     self.odesign: str = design_name
+PyAEDT ERROR:   File "C:\Users\dheer\AppData\Roaming\Python\Python311\site-packages\ansys\aedt\core\application\design.py", line 1528, in odesign
+PyAEDT ERROR:     if self._assert_consistent_design_type(des_name) == des_name:
+PyAEDT ERROR:   File "C:\Users\dheer\AppData\Roaming\Python\Python311\site-packages\ansys\aedt\core\application\design.py", line 5045, in _assert_consistent_design_type
+PyAEDT ERROR:     dtype = self._odesign.GetDesignType()
+PyAEDT ERROR:             ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+PyAEDT ERROR: 'nonetype' object has no attribute 'getdesigntype' on _assert_consistent_design_type
+PyAEDT ERROR: Last Electronics Desktop Message - [error]  script macro error: access to the requested resource is not permitted. (08:16:56 pm  nov 18, 2026)
+PyAEDT ERROR: Method arguments: 
+PyAEDT ERROR:     des_name = stack 
+PyAEDT ERROR: **************************************************************
+PyAEDT INFO: Desktop has been released.
+st2_x7.07_0.46667-0.1-15.1-25.0_d0 FAILED AttributeError("'NoneType' object has no attribute 'GetDesignType'")
+PyAEDT INFO: Parsing D:\Cold Plate Competition\icepak\st2_x-3.75_none_d0.aedt.
+PyAEDT INFO: Python version 3.11.1 (tags/v3.11.1:a7a450f, Dec  6 2022, 19:58:39) [MSC v.1934 64 bit (AMD64)].
+PyAEDT INFO: PyAEDT version 1.10.0.
+PyAEDT INFO: Initializing new Desktop session.
+PyAEDT INFO: AEDT version 2025.2SV Student.
+PyAEDT INFO: File D:\Cold Plate Competition\icepak\st2_x-3.75_none_d0.aedt correctly loaded. Elapsed time: 0m 0sec
+PyAEDT INFO: New AEDT session is starting on gRPC port 49960.
+PyAEDT INFO: Starting new AEDT gRPC session on port 49960.
+PyAEDT INFO: Launching AEDT server with gRPC transport mode: TransportMode.WNUA
+PyAEDT INFO: Electronics Desktop started on gRPC port 49960 after 9.9 seconds.
+PyAEDT INFO: AEDT installation Path D:\Ansys ICEPAK\ANSYS Inc\ANSYS Student\v252\AnsysEM
+PyAEDT INFO: 2025.2SV Student version started with process ID 31036.
+PyAEDT INFO: Non-graphical mode detected. Disabling Desktop logs.
+PyAEDT INFO: Project st2_x-3.75_none_d0 has been opened.
+PyAEDT ERROR: **************************************************************
+PyAEDT ERROR:   File "D:\Cold Plate Competition\icepak\export_archives.py", line 10, in <module>
+PyAEDT ERROR:     ipk = Icepak(project=os.path.join(HERE, tag + ".aedt"), design="stack", version="2025.2", student_version=True, non_graphical=True, new_desktop=True)
+PyAEDT ERROR:   File "C:\Users\dheer\AppData\Roaming\Python\Python311\site-packages\ansys\aedt\core\icepak.py", line 189, in __init__
+PyAEDT ERROR:     FieldAnalysisIcepak.__init__(
+PyAEDT ERROR:   File "C:\Users\dheer\AppData\Roaming\Python\Python311\site-packages\ansys\aedt\core\application\analysis_icepak.py", line 116, in __init__
+PyAEDT ERROR:     FieldAnalysis3D.__init__(
+PyAEDT ERROR:   File "C:\Users\dheer\AppData\Roaming\Python\Python311\site-packages\ansys\aedt\core\application\analysis_3d.py", line 138, in __init__
+PyAEDT ERROR:     Analysis.__init__(
+PyAEDT ERROR:   File "C:\Users\dheer\AppData\Roaming\Python\Python311\site-packages\ansys\aedt\core\application\analysis.py", line 157, in __init__
+PyAEDT ERROR:     Design.__init__(
+PyAEDT ERROR:   File "C:\Users\dheer\AppData\Roaming\Python\Python311\site-packages\ansys\aedt\core\application\design.py", line 271, in __init__
+PyAEDT ERROR:     self.odesign: str = design_name
+PyAEDT ERROR:   File "C:\Users\dheer\AppData\Roaming\Python\Python311\site-packages\ansys\aedt\core\application\design.py", line 1528, in odesign
+PyAEDT ERROR:     if self._assert_consistent_design_type(des_name) == des_name:
+PyAEDT ERROR:   File "C:\Users\dheer\AppData\Roaming\Python\Python311\site-packages\ansys\aedt\core\application\design.py", line 5045, in _assert_consistent_design_type
+PyAEDT ERROR:     dtype = self._odesign.GetDesignType()
+PyAEDT ERROR:             ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+PyAEDT ERROR: 'nonetype' object has no attribute 'getdesigntype' on _assert_consistent_design_type
+PyAEDT ERROR: Last Electronics Desktop Message - [error]  script macro error: access to the requested resource is not permitted. (08:17:09 pm  nov 18, 2026)
+PyAEDT ERROR: Method arguments: 
+PyAEDT ERROR:     des_name = stack 
+PyAEDT ERROR: **************************************************************
+PyAEDT INFO: Desktop has been released.
+st2_x-3.75_none_d0 FAILED AttributeError("'NoneType' object has no attribute 'GetDesignType'")
+PyAEDT INFO: Parsing D:\Cold Plate Competition\icepak\st2_x-3.75_0.46667-0.1-15.1-25.0_d0.aedt.
+PyAEDT INFO: Python version 3.11.1 (tags/v3.11.1:a7a450f, Dec  6 2022, 19:58:39) [MSC v.1934 64 bit (AMD64)].
+PyAEDT INFO: PyAEDT version 1.10.0.
+PyAEDT INFO: Initializing new Desktop session.
+PyAEDT INFO: AEDT version 2025.2SV Student.
+PyAEDT INFO: File D:\Cold Plate Competition\icepak\st2_x-3.75_0.46667-0.1-15.1-25.0_d0.aedt correctly loaded. Elapsed time: 0m 0sec
+PyAEDT INFO: New AEDT session is starting on gRPC port 49970.
+PyAEDT INFO: Starting new AEDT gRPC session on port 49970.
+PyAEDT INFO: Launching AEDT server with gRPC transport mode: TransportMode.WNUA
+PyAEDT INFO: Electronics Desktop started on gRPC port 49970 after 9.9 seconds.
+PyAEDT INFO: AEDT installation Path D:\Ansys ICEPAK\ANSYS Inc\ANSYS Student\v252\AnsysEM
+PyAEDT INFO: 2025.2SV Student version started with process ID 36888.
+PyAEDT INFO: Non-graphical mode detected. Disabling Desktop logs.
+PyAEDT INFO: Project st2_x-3.75_0.46667-0.1-15.1-25.0_d0 has been opened.
+PyAEDT ERROR: **************************************************************
+PyAEDT ERROR:   File "D:\Cold Plate Competition\icepak\export_archives.py", line 10, in <module>
+PyAEDT ERROR:     ipk = Icepak(project=os.path.join(HERE, tag + ".aedt"), design="stack", version="2025.2", student_version=True, non_graphical=True, new_desktop=True)
+PyAEDT ERROR:   File "C:\Users\dheer\AppData\Roaming\Python\Python311\site-packages\ansys\aedt\core\icepak.py", line 189, in __init__
+PyAEDT ERROR:     FieldAnalysisIcepak.__init__(
+PyAEDT ERROR:   File "C:\Users\dheer\AppData\Roaming\Python\Python311\site-packages\ansys\aedt\core\application\analysis_icepak.py", line 116, in __init__
+PyAEDT ERROR:     FieldAnalysis3D.__init__(
+PyAEDT ERROR:   File "C:\Users\dheer\AppData\Roaming\Python\Python311\site-packages\ansys\aedt\core\application\analysis_3d.py", line 138, in __init__
+PyAEDT ERROR:     Analysis.__init__(
+PyAEDT ERROR:   File "C:\Users\dheer\AppData\Roaming\Python\Python311\site-packages\ansys\aedt\core\application\analysis.py", line 157, in __init__
+PyAEDT ERROR:     Design.__init__(
+PyAEDT ERROR:   File "C:\Users\dheer\AppData\Roaming\Python\Python311\site-packages\ansys\aedt\core\application\design.py", line 271, in __init__
+PyAEDT ERROR:     self.odesign: str = design_name
+PyAEDT ERROR:   File "C:\Users\dheer\AppData\Roaming\Python\Python311\site-packages\ansys\aedt\core\application\design.py", line 1528, in odesign
+PyAEDT ERROR:     if self._assert_consistent_design_type(des_name) == des_name:
+PyAEDT ERROR:   File "C:\Users\dheer\AppData\Roaming\Python\Python311\site-packages\ansys\aedt\core\application\design.py", line 5045, in _assert_consistent_design_type
+PyAEDT ERROR:     dtype = self._odesign.GetDesignType()
+PyAEDT ERROR:             ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+PyAEDT ERROR: 'nonetype' object has no attribute 'getdesigntype' on _assert_consistent_design_type
+PyAEDT ERROR: Last Electronics Desktop Message - [error]  script macro error: access to the requested resource is not permitted. (08:17:22 pm  nov 18, 2026)
+PyAEDT ERROR: Method arguments: 
+PyAEDT ERROR:     des_name = stack 
+PyAEDT ERROR: **************************************************************
+PyAEDT INFO: Desktop has been released.
+st2_x-3.75_0.46667-0.1-15.1-25.0_d0 FAILED AttributeError("'NoneType' object has no attribute 'GetDesignType'")

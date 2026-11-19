@@ -1,0 +1,36 @@
+{
+ "case": "straight",
+ "Ls_ry": null,
+ "region_bbox": [
+  0.0,
+  0.0,
+  -1.0,
+  0.2,
+  4.0,
+  9.8
+ ],
+ "heat_W": 0.704,
+ "solved": true,
+ "inlet_Pressure": {
+  "Min": "2229.36",
+  "Max": "2275.8",
+  "Mean": "2247.75",
+  "Stdev": "16.7615",
+  "Unit": "N/m^2"
+ },
+ "outlet_Pressure": {
+  "Min": "-0.312016",
+  "Max": "0.158436",
+  "Mean": "-0.00274785",
+  "Stdev": "0.0237835",
+  "Unit": "N/m^2"
+ },
+ "heater_Temperature": {
+  "Min": "49.5623",
+  "Max": "50.9306",
+  "Mean": "50.3447",
+  "Stdev": "0.44612",
+  "Unit": "C"
+ },
+ "elapsed_s": 101
+}

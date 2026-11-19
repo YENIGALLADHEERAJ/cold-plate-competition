@@ -1,0 +1,39 @@
+{
+ "case": "straight",
+ "tag": "straight_L24.6_dz0.1",
+ "Ls_ry": null,
+ "LZ": 24.6,
+ "dz": "0.1",
+ "region_bbox": [
+  0.0,
+  0.0,
+  -1.0,
+  0.2,
+  4.0,
+  25.6
+ ],
+ "heat_W": 1.968,
+ "solved": true,
+ "inlet_Pressure": {
+  "Min": "6077.44",
+  "Max": "6119.48",
+  "Mean": "6093.55",
+  "Stdev": "15.1854",
+  "Unit": "N/m^2"
+ },
+ "outlet_Pressure": {
+  "Min": "-0.0854012",
+  "Max": "0.129146",
+  "Mean": "-0.00137681",
+  "Stdev": "0.0115693",
+  "Unit": "N/m^2"
+ },
+ "heater_Temperature": {
+  "Min": "49.6143",
+  "Max": "55.3552",
+  "Mean": "52.7057",
+  "Stdev": "1.8369",
+  "Unit": "C"
+ },
+ "elapsed_s": 121
+}

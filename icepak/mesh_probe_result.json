@@ -1,0 +1,25 @@
+{
+ "variants": [
+  {
+   "name": "base",
+   "update": true,
+   "error": "GrpcApiError('Failed to execute gRPC AEDT command: GenerateMesh')"
+  },
+  {
+   "name": "noMLM",
+   "error": "GrpcApiError('Failed to execute gRPC AEDT command: GetObjectsInGroup')"
+  },
+  {
+   "name": "noMLM_ratio20",
+   "error": "GrpcApiError('Failed to execute gRPC AEDT command: GetObjectsInGroup')"
+  },
+  {
+   "name": "noMLM_noProx",
+   "error": "GrpcApiError('Failed to execute gRPC AEDT command: GetObjectsInGroup')"
+  },
+  {
+   "name": "classic",
+   "error": "GrpcApiError('Failed to execute gRPC AEDT command: GetObjectsInGroup')"
+  }
+ ]
+}
