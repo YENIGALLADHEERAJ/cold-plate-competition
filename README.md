@@ -46,9 +46,3 @@ cd icepak && py batch.py jobs_final.txt                    # 26 columns x 2 desi
 cd paper && py compute_results.py && py build_paper.py     # Table I, figures, paper
 ```
 Not tracked (too large or regenerable): `cad/canopy_A.step` (212 MB; a zipped copy is in `cad/` and `submission/CAD/`), Icepak project folders and logs, OpenFOAM case folders, and the 100 MB `simulation_files.zip` (rebuild by zipping `submission/simulation/`).
-
-## Status
-Design, simulations, paper draft and submission package are complete. Remaining: team names and the AI-use statement in the paper, organizer reply on the chip model, faculty review, registration and upload.
-
-## AI use
-Claude (Anthropic) was used extensively for the analysis and CAD scripts, Icepak automation and drafting. This is disclosed in the paper's Acknowledgments, as the competition requires.
