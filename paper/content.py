@@ -100,6 +100,7 @@ def content(r, tbl, fom_def):
          "brazing cannot make it, because there is no access to bond or cut a roof over 271 open micro-channels without filling them. Electrochemical "
          "AM builds it layer by layer: the 45° V underside of each strip rises from the fin edges, 0.05 mm over half a gap, so the roof is "
          "self-supporting (≥ 20° overhang rule) and needs no supports or post-processing inside the channels."),
+        ("fig", "fig/canopy_cad.png", "Canopy geometry from our CAD generator. (a) A patch of the fin plate with the slotted canopy (the full plate has 271 fins and 18 strips per HBM band). (b) Section through one strip: the 45° V underside makes the 0.1 mm roof self-supporting over every 0.1 mm gap."),
         ("BodyText", "We sized every feature for the 33⅓ µm XY voxel grid: fin and gap 0.1 mm (3 px), pitch 0.2 mm (6 px), strip 0.467 mm (14 px), slot "
          "0.1 mm (3 px), strip pitch 0.567 mm (17 px). The canopy edge (15.1 mm) and the band end (25.0 mm) are also on the grid. Our parametric "
          "generator (CadQuery) builds the plate from a JSON description and checks it automatically. It checks grid alignment, minimum positive and "
@@ -110,7 +111,7 @@ def content(r, tbl, fom_def):
         ("BodyText", "[Mentor acknowledgment, if any.] **Use of AI-generated content:** in line with the IEEE policy on AI-generated content, the team "
          "used Claude (Anthropic), an AI assistant, extensively in this project. It wrote and ran the Python analysis code (reduced-order plate model, "
          "unit-cell solver, power-map parsing), the Icepak automation scripts (PyAEDT), the CadQuery CAD generator and DfAM checker, and the plotting "
-         "scripts that produced Figs. 1–4. It also drafted the text of every section of this paper. The team set the objectives, reviewed the "
+         "scripts that produced Figs. 1–5. It also drafted the text of every section of this paper. The team set the objectives, reviewed the "
          "analyses and results, and edited and approved the final text. [Team: edit this statement so it matches your actual use.]"),
         ("Heading1", "References"),
         ("references", "ASME K-16 / IEEE ITherm, “2026–2027 Student Cold Plate Design Competition: guidance,” version 10/24/2026, revised Nov. 19, 2026."),
