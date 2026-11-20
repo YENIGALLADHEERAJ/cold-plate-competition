@@ -72,8 +72,8 @@ def content(r, tbl, fom_def):
          "T_{GPU} and T_{HBM} are the maxima over all cells, as in the guidance [1]." + mesh),
         ("BodyText", "**Pressure drop.** The slice models give the pressure drop from the plenum to the outlet slot (fins, canopy and slot). We added the "
          "manifold and fittings from loss coefficients [6]. The two 90° barbed fittings (5.59 mm bore, 1.53 m/s) have K ≈ 2.9 each, and the ports and "
-         "plenum turns add about 0.2 kPa: %s kPa in total. Together with the fins this gives %s psi (baseline) and %s psi (design), well below the 4 psi "
-         "penalty threshold." % (fmt(r["dp_manifold_Pa"] / 1e3), fmt(b["dp_psi"], 2), fmt(d["dp_psi"], 2))),
+         "plenum turns add about 0.2 kPa: %s kPa in total. Together with the fins this gives ΔP = P_{inlet} − P_{outlet} = %s psi (baseline) and %s psi (design), "
+         "well below the 4 psi penalty threshold." % (fmt(r["dp_manifold_Pa"] / 1e3), fmt(b["dp_psi"], 2), fmt(d["dp_psi"], 2))),
         ("BodyText", "**Results.** The canopy lowers the hottest HBM sensor by %s K and leaves the GPU unchanged (Fig. 2, Fig. 4). Both maxima sit in "
          "the 83 W GPU columns (x = ±7–9 mm). The GPU peak is the 8 W row on the outlet line, where the coolant has collected the heat of the whole "
          "column; the canopy does not change the flow there. The HBM peak is the first HBM row, which receives heat from the adjacent 8 W GPU edge "
@@ -113,7 +113,7 @@ def content(r, tbl, fom_def):
          "scripts that produced Figs. 1–4. It also drafted the text of every section of this paper. The team set the objectives, reviewed the "
          "analyses and results, and edited and approved the final text. [Team: edit this statement so it matches your actual use.]"),
         ("Heading1", "References"),
-        ("references", "ASME K-16 / IEEE ITherm, “2026–2027 Student Cold Plate Design Competition: guidance,” version 10/24/2026."),
+        ("references", "ASME K-16 / IEEE ITherm, “2026–2027 Student Cold Plate Design Competition: guidance,” version 10/24/2026, revised Nov. 19, 2026."),
         ("references", "D. B. Tuckerman and R. F. W. Pease, “High-performance heat sinking for VLSI,” *IEEE Electron Device Lett.*, vol. EDL-2, no. 5, pp. 126–129, 1981."),
         ("references", "G. M. Harpole and J. E. Eninger, “Micro-channel heat exchanger optimization,” in *Proc. 7th IEEE SEMI-THERM Symp.*, 1991, pp. 59–63."),
         ("references", "R. K. Shah and A. L. London, *Laminar Flow Forced Convection in Ducts*. New York: Academic Press, 1978."),

@@ -207,3 +207,8 @@ Prior K-16 competition (2025-26) used split flow entering at the top centre and 
 - 3-D Icepak manifold CFD with porous fin blocks: abandoned. Loss-curve resistance fails to create; device-resistance test ducts crash the student solver ("Engine terminated unexpectedly", "Failed to obtain mesh size for ... Student mesh limit check").
 - 1-D dividing-manifold model (manifold/plenum_1d.py; plenum 3 x 52.15 mm, inlet Re ~2460, fins 5.17 kPa linear): column flow spread 0.99% (full momentum recovery), 0.46% (half), 0.07% (friction only); x=+/-8: within 0.2%. Uniform-flow column assumption confirmed (~0.1 K effect).
 - Canopy V underside bound (extra 0.05 mm blockage over the outer half-gap, x=7.07): HBM 62.44 vs 62.45, GPU 97.77 vs 97.76, dP 5.14 vs 5.17 kPa. Flat-roof model adequate.
+
+## 2026-11-20 organizers' correction (guidance revised Nov 19, 2026)
+- dP = P_inlet - P_outlet (positive), penalty positive and subtracted. Only other change: datasheet link removed. Denominators (T_baseline - T_inlet) unchanged from v4.
+- Our numbers already used P_inlet - P_outlet (Icepak inlet pressure vs 0 Pa outlet + manifold estimate): FoM 0.106 unchanged, dP 1.61 / 1.75 psi, no penalty.
+- Paper: template FoM text corrected to P_inlet - P_outlet (build_paper.py), pressure-drop paragraph states the convention, reference [1] cites the Nov 19 revision.

@@ -66,6 +66,11 @@ for label, val in table_values(r):
     tbl = fill(tbl, label, val)
 # keep the template's FoM definition paragraphs (with their equations): blocks 15..21
 fom_def = "".join(blocks[15:22])
+# organizers' correction (Nov 19, 2026): dP = P_inlet - P_outlet (positive), template still reads P_out - P_inlet
+_i = fom_def.index("<m:t>out</m:t>"); _j = fom_def.index("<m:t>inlet</m:t>", _i)
+assert fom_def.count("<m:t>out</m:t>") == 1
+fom_def = fom_def[:_j] + "<m:t>outlet</m:t>" + fom_def[_j + len("<m:t>inlet</m:t>"):]     # second subscript first (index unchanged before it)
+fom_def = fom_def[:_i] + "<m:t>inlet</m:t>" + fom_def[_i + len("<m:t>out</m:t>"):]
 title = blocks[0]; authors = "".join(blocks[1:6])
 body = build_blocks(content(r, tbl, fom_def))
 abs_xml = blocks[6]

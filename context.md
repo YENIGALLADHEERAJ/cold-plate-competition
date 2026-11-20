@@ -6,6 +6,7 @@ Project folder: `D:\Cold Plate Competition\`
 ## 1. The problem
 Design an additively manufactured (Fabric8Labs ECAM, pure copper) fin plate for a liquid cold plate cooling a GPU/HBM test vehicle.
 - Only the **fin plate** may change (54.1 x 52.15 x 2 mm design space on the unmodified 78 x 78 x 2 mm baseplate). Manifold, gasket, baseplate stay fixed.
+- Guidance revised Nov 19, 2026 (`2026-2027-ASME-Cold-Plate-Design-Competition-Guidance_19112026.pdf`): dP = P_inlet - P_outlet (positive); our numbers already follow it.
 - Inputs: water, 2.25 L/min, 45 C inlet, 0.2 mm TIM at 20 W/m-K. Power: 1492.8 W total (GPU hot cells 8 W per 2x2 mm cell = 200 W/cm2; HBM peak 2 W/cell).
 - **FoM** = 0.3*(Tgpu_base - Tgpu)/(Tgpu_base - Tin) + 0.7*(Thbm_base - Thbm)/(Thbm_base - Tin) - 0.1*max(dP - 4 psi, 0). Baselines come from our own simulation of the provided fin plate. Disqualified if T_GPU > 100 C or T_HBM > 70 C. The temperature is the max over the 2x2 mm RTD cells.
 - Print rules: 33 1/3 um XY grid, min feature 0.1 mm, max positive XY feature 0.5 mm, Z layers >= 30 um, overhang >= 20 deg from the XY plane, STEP submission.
