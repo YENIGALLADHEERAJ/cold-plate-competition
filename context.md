@@ -10,7 +10,7 @@ Design an additively manufactured (Fabric8Labs ECAM, pure copper) fin plate for 
 - Inputs: water, 2.25 L/min, 45 C inlet, 0.2 mm TIM at 20 W/m-K. Power: 1492.8 W total (GPU hot cells 8 W per 2x2 mm cell = 200 W/cm2; HBM peak 2 W/cell).
 - **FoM** = 0.3*(Tgpu_base - Tgpu)/(Tgpu_base - Tin) + 0.7*(Thbm_base - Thbm)/(Thbm_base - Tin) - 0.1*max(dP - 4 psi, 0). Baselines come from our own simulation of the provided fin plate. Disqualified if T_GPU > 100 C or T_HBM > 70 C. The temperature is the max over the 2x2 mm RTD cells.
 - Print rules: 33 1/3 um XY grid, min feature 0.1 mm, max positive XY feature 0.5 mm, Z layers >= 30 um, overhang >= 20 deg from the XY plane, STEP submission.
-- Scoring: predicted FoM + analysis, innovative AM use, communication (white paper 3-4 pages on the template). Best designs get printed and tested; finalists present at ITherm (May 2027).
+- Scoring: predicted FoM + analysis, innovative AM use, communication (white paper 3-4 pages on the template). Best designs get printed and tested; finalists present at IEEE ITherm 2027 (Denver, June 1-4, 2027; the guidance PDF says "May", the website says June).
 
 ## 2. What we found (key facts)
 - **Flow direction confirmed** from the guidance diagram: edge fitting (x ~ -34.6) = inlet into the plenum over the HBM zones; central fitting = outlet. Water drops into the fins in the open HBM zones (|z| > 15.1), flows toward the centre under the gaskets (|z| 1.5-15.1), exits via the central slot.
